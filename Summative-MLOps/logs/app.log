@@ -1,0 +1,143 @@
+2026-11-26 14:15:31,386 INFO api.main API request method=GET path=/ status=404 duration_ms=0.96
+2026-11-26 14:15:40,026 INFO api.main API request method=GET path=/docs status=200 duration_ms=0.49
+2026-11-26 14:15:40,650 INFO api.main API request method=GET path=/openapi.json status=200 duration_ms=23.67
+2026-11-26 14:16:02,070 INFO api.main API request method=GET path=/docs status=200 duration_ms=0.31
+2026-11-26 14:16:02,163 INFO api.main API request method=GET path=/openapi.json status=200 duration_ms=0.45
+2026-11-26 14:16:39,394 WARNING tensorflow TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-11-26 14:16:39,671 INFO api.main API request method=GET path=/model/info status=200 duration_ms=547.34
+2026-11-26 14:16:49,699 INFO api.main API request method=GET path=/model/info status=200 duration_ms=15.36
+2026-11-26 14:17:59,522 INFO api.main API request method=GET path=/monitoring/summary status=200 duration_ms=9.88
+2026-11-26 14:18:01,386 INFO api.main API request method=GET path=/monitoring/summary status=200 duration_ms=2.84
+2026-11-26 14:18:20,972 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=3.56
+2026-11-26 14:18:23,723 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=3.40
+2026-11-26 14:21:28,936 INFO api.main Prediction completed
+2026-11-26 14:21:28,937 INFO api.main API request method=POST path=/predict status=200 duration_ms=2730.77
+2026-11-26 14:22:20,498 INFO api.main Prediction completed
+2026-11-26 14:22:20,499 INFO api.main API request method=POST path=/predict status=200 duration_ms=114.17
+2026-11-26 14:25:44,394 INFO api.main API request method=GET path=/health status=200 duration_ms=1.28
+2026-11-26 14:25:44,428 INFO api.main API request method=GET path=/model/info status=200 duration_ms=16.69
+2026-11-26 14:25:44,442 INFO api.main API request method=GET path=/monitoring/summary status=200 duration_ms=4.12
+2026-11-26 14:25:44,456 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=4.43
+2026-11-26 14:25:44,482 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=3.45
+2026-11-26 14:25:44,514 INFO api.main API request method=GET path=/logs/recent status=200 duration_ms=10.64
+2026-11-26 14:31:32,781 INFO api.main API request method=GET path=/health status=200 duration_ms=1.24
+2026-11-26 14:31:32,800 INFO api.main API request method=GET path=/model/info status=200 duration_ms=16.13
+2026-11-26 14:31:32,810 INFO api.main API request method=GET path=/monitoring/summary status=200 duration_ms=2.85
+2026-11-26 14:31:32,820 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=4.52
+2026-11-26 14:31:32,838 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=4.51
+2026-11-26 14:31:32,856 INFO api.main API request method=GET path=/logs/recent status=200 duration_ms=10.64
+2026-11-26 14:31:43,792 INFO api.main API request method=GET path=/health status=200 duration_ms=0.83
+2026-11-26 14:31:43,809 INFO api.main API request method=GET path=/model/info status=200 duration_ms=14.38
+2026-11-26 14:31:43,840 INFO api.main API request method=GET path=/monitoring/summary status=200 duration_ms=2.16
+2026-11-26 14:31:43,851 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=5.14
+2026-11-26 14:31:43,963 INFO api.main Prediction completed
+2026-11-26 14:31:43,965 INFO api.main API request method=POST path=/predict status=200 duration_ms=102.81
+2026-11-26 14:31:45,040 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=5.77
+2026-11-26 14:31:45,064 INFO api.main API request method=GET path=/logs/recent status=200 duration_ms=12.54
+2026-11-26 14:34:50,086 INFO api.main API request method=GET path=/health status=200 duration_ms=1.39
+2026-11-26 14:34:50,106 INFO api.main API request method=GET path=/model/info status=200 duration_ms=16.56
+2026-11-26 14:34:50,114 INFO api.main API request method=GET path=/monitoring/summary status=200 duration_ms=2.01
+2026-11-26 14:34:50,124 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=3.91
+2026-11-26 14:34:50,139 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=3.43
+2026-11-26 14:34:50,156 INFO api.main API request method=GET path=/logs/recent status=200 duration_ms=11.16
+2026-11-26 14:34:52,765 INFO api.main API request method=GET path=/health status=200 duration_ms=1.10
+2026-11-26 14:34:52,787 INFO api.main API request method=GET path=/model/info status=200 duration_ms=17.38
+2026-11-26 14:34:52,795 INFO api.main API request method=GET path=/monitoring/summary status=200 duration_ms=2.25
+2026-11-26 14:34:52,805 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=2.92
+2026-11-26 14:34:53,089 INFO api.main API request method=POST path=/predict/batch status=200 duration_ms=271.26
+2026-11-26 14:34:53,117 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=4.98
+2026-11-26 14:34:53,155 INFO api.main API request method=GET path=/logs/recent status=200 duration_ms=10.90
+2026-11-26 15:47:04,553 INFO api.main API request method=GET path=/health status=200 duration_ms=2.52
+2026-11-26 15:47:04,695 INFO api.main API request method=GET path=/model/info status=200 duration_ms=115.68
+2026-11-26 15:47:04,715 INFO api.main API request method=GET path=/monitoring/summary status=200 duration_ms=10.03
+2026-11-26 15:47:04,735 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=6.30
+2026-11-26 15:47:04,765 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=6.97
+2026-11-26 15:47:04,807 INFO api.main API request method=GET path=/logs/recent status=200 duration_ms=27.27
+2026-11-26 15:49:25,443 INFO api.main API request method=GET path=/health status=200 duration_ms=3.16
+2026-11-26 15:49:25,483 INFO api.main API request method=GET path=/model/info status=200 duration_ms=33.34
+2026-11-26 15:49:25,508 INFO api.main API request method=GET path=/monitoring/summary status=200 duration_ms=7.86
+2026-11-26 15:49:25,530 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=8.80
+2026-11-26 15:49:25,560 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=7.27
+2026-11-26 15:49:25,596 INFO api.main API request method=GET path=/logs/recent status=200 duration_ms=21.45
+2026-11-26 15:49:42,846 INFO api.main API request method=GET path=/health status=200 duration_ms=2.34
+2026-11-26 15:49:42,884 INFO api.main API request method=GET path=/model/info status=200 duration_ms=32.68
+2026-11-26 15:49:42,901 INFO api.main API request method=GET path=/monitoring/summary status=200 duration_ms=5.41
+2026-11-26 15:49:42,921 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=6.87
+2026-11-26 15:49:42,946 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=5.94
+2026-11-26 15:49:42,994 INFO api.main API request method=GET path=/logs/recent status=200 duration_ms=16.93
+2026-11-26 15:49:54,159 INFO api.main API request method=GET path=/health status=200 duration_ms=1.47
+2026-11-26 15:49:54,198 INFO api.main API request method=GET path=/model/info status=200 duration_ms=24.63
+2026-11-26 15:49:54,216 INFO api.main API request method=GET path=/monitoring/summary status=200 duration_ms=4.80
+2026-11-26 15:49:54,235 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=6.10
+2026-11-26 15:49:54,451 INFO api.main Prediction completed
+2026-11-26 15:49:54,452 INFO api.main API request method=POST path=/predict status=200 duration_ms=200.71
+2026-11-26 15:49:54,518 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=15.29
+2026-11-26 15:49:54,568 INFO api.main API request method=GET path=/logs/recent status=200 duration_ms=27.83
+2026-11-26 15:50:31,213 INFO api.main API request method=GET path=/health status=200 duration_ms=2.73
+2026-11-26 15:50:31,258 INFO api.main API request method=GET path=/model/info status=200 duration_ms=38.23
+2026-11-26 15:50:31,279 INFO api.main API request method=GET path=/monitoring/summary status=200 duration_ms=5.26
+2026-11-26 15:50:31,298 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=5.03
+2026-11-26 15:50:31,325 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=7.54
+2026-11-26 15:50:31,358 INFO api.main API request method=GET path=/logs/recent status=200 duration_ms=21.70
+2026-11-26 15:50:33,515 INFO api.main API request method=GET path=/health status=200 duration_ms=2.04
+2026-11-26 15:50:33,549 INFO api.main API request method=GET path=/model/info status=200 duration_ms=27.09
+2026-11-26 15:50:33,563 INFO api.main API request method=GET path=/monitoring/summary status=200 duration_ms=3.45
+2026-11-26 15:50:33,581 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=4.72
+2026-11-26 15:50:34,215 INFO api.main API request method=POST path=/predict/batch status=200 duration_ms=607.38
+2026-11-26 15:50:34,249 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=14.43
+2026-11-26 15:50:34,296 INFO api.main API request method=GET path=/logs/recent status=200 duration_ms=26.30
+2026-11-26 16:11:25,040 WARNING tensorflow TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-11-26 16:11:25,566 INFO api.main API request method=GET path=/health status=200 duration_ms=1025.88
+2026-11-26 16:11:25,625 INFO api.main API request method=GET path=/model/info status=200 duration_ms=53.17
+2026-11-26 16:11:25,649 INFO api.main API request method=GET path=/monitoring/summary status=200 duration_ms=9.93
+2026-11-26 16:11:25,709 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=41.59
+2026-11-26 16:11:25,847 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=7.30
+2026-11-26 16:11:25,891 INFO api.main API request method=GET path=/logs/recent status=200 duration_ms=27.40
+2026-11-26 16:11:31,311 INFO api.main API request method=GET path=/health status=200 duration_ms=2.20
+2026-11-26 16:11:31,368 INFO api.main API request method=GET path=/model/info status=200 duration_ms=27.88
+2026-11-26 16:11:31,385 INFO api.main API request method=GET path=/monitoring/summary status=200 duration_ms=3.93
+2026-11-26 16:11:31,404 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=7.23
+2026-11-26 16:11:33,783 INFO api.main Retraining started
+2026-11-26 16:14:09,797 INFO src.training.retrain Candidate rejected: baseline_macro_f1=0.9312 candidate_macro_f1=0.0182
+2026-11-26 16:14:10,142 INFO api.main Retraining completed; promoted=False macro_f1=0.0182
+2026-11-26 16:14:10,187 INFO api.main API request method=POST path=/retrain status=200 duration_ms=158422.87
+2026-11-26 16:14:10,250 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=8.19
+2026-11-26 16:14:10,289 INFO api.main API request method=GET path=/logs/recent status=200 duration_ms=25.51
+2026-11-26 16:29:18,695 WARNING tensorflow TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-11-26 16:29:19,337 INFO api.main API request method=GET path=/health status=200 duration_ms=1365.77
+2026-11-26 16:29:19,397 INFO api.main API request method=GET path=/model/info status=200 duration_ms=38.41
+2026-11-26 16:29:19,441 INFO api.main API request method=GET path=/monitoring/summary status=200 duration_ms=29.46
+2026-11-26 16:29:19,473 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=13.54
+2026-11-26 16:29:19,509 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=8.54
+2026-11-26 16:29:19,547 INFO api.main API request method=GET path=/logs/recent status=200 duration_ms=23.64
+2026-11-26 16:41:06,872 WARNING tensorflow TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-11-26 16:41:07,351 INFO api.main API request method=GET path=/health status=200 duration_ms=917.25
+2026-11-26 16:41:07,407 INFO api.main API request method=GET path=/model/info status=200 duration_ms=38.78
+2026-11-26 16:41:07,426 INFO api.main API request method=GET path=/monitoring/summary status=200 duration_ms=4.95
+2026-11-26 16:41:07,443 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=6.61
+2026-11-26 16:41:07,541 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=7.26
+2026-11-26 16:41:07,589 INFO api.main API request method=GET path=/logs/recent status=200 duration_ms=20.41
+2026-11-26 16:41:09,557 INFO api.main API request method=GET path=/health status=200 duration_ms=2.58
+2026-11-26 16:41:09,591 INFO api.main API request method=GET path=/model/info status=200 duration_ms=27.90
+2026-11-26 16:41:09,608 INFO api.main API request method=GET path=/monitoring/summary status=200 duration_ms=5.28
+2026-11-26 16:41:09,623 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=5.94
+2026-11-26 16:41:11,947 INFO api.main Retraining started
+2026-11-26 16:43:47,188 INFO src.training.retrain Candidate rejected: baseline_macro_f1=0.9003 candidate_macro_f1=0.0423
+2026-11-26 16:43:47,522 INFO api.main Retraining completed; promoted=False macro_f1=0.0423
+2026-11-26 16:43:47,552 INFO api.main API request method=POST path=/retrain status=200 duration_ms=157632.53
+2026-11-26 16:43:47,630 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=12.25
+2026-11-26 16:43:47,672 INFO api.main API request method=GET path=/logs/recent status=200 duration_ms=21.60
+2026-11-26 17:04:07,179 INFO api.main API request method=GET path=/health status=200 duration_ms=3.34
+2026-11-26 17:04:07,256 INFO api.main API request method=GET path=/model/info status=200 duration_ms=48.97
+2026-11-26 17:04:07,288 INFO api.main API request method=GET path=/monitoring/summary status=200 duration_ms=15.81
+2026-11-26 17:04:07,333 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=14.37
+2026-11-26 17:04:07,395 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=12.19
+2026-11-26 17:04:07,456 INFO api.main API request method=GET path=/logs/recent status=200 duration_ms=30.12
+2026-11-26 17:34:31,998 INFO api.main API request method=GET path=/health status=200 duration_ms=44.04
+2026-11-26 17:34:32,109 INFO api.main API request method=GET path=/model/info status=200 duration_ms=64.52
+2026-11-26 17:34:32,157 INFO api.main API request method=GET path=/monitoring/summary status=200 duration_ms=26.74
+2026-11-26 17:34:32,207 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=25.72
+2026-11-26 17:34:32,526 INFO api.main API request method=GET path=/monitoring/events status=200 duration_ms=10.60
+2026-11-26 17:34:32,603 INFO api.main API request method=GET path=/logs/recent status=200 duration_ms=51.76
+2026-11-26 19:23:15,254 WARNING tensorflow TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-11-26 19:23:16,415 INFO httpx HTTP Request: POST http://testserver/predict/batch "HTTP/1.1 200 OK"
